@@ -1,4 +1,4 @@
-# IPL Match Analyzer - Version 2 (object-oriented)
+# IPL Match Analyzer 
 
 Everything is a class: `IPLDataset`, `MatchAnalyzer`, `ChartPlotter`, `ReportBuilder`, `MenuApp`. Custom exceptions (`DataFileError`, `TeamNotFoundError`, `VenueNotFoundError`, `AmbiguousVenueError`) drive the error messages, and the menu uses dictionary dispatch.
 
